@@ -1,0 +1,150 @@
+
+export const ROLES = {
+  ADMIN: "admin",
+  CARETAKER: "caretaker",
+  BOOKER: "booker",
+};
+
+export const ROLE_LABELS = {
+  admin: "Administrator",
+  caretaker: "Caretaker",
+  booker: "Booking Person",
+};
+
+export const DEMO_USERS = {
+  admin: {
+    id: "ADM001",
+    name: "Admin User",
+    email: "admin@example.com",
+    role: ROLES.ADMIN,
+    status: "active",
+  },
+
+  caretaker: {
+    id: "CT001",
+    name: "Priya Kumar",
+    email: "caretaker@example.com",
+    role: ROLES.CARETAKER,
+    verificationStatus: "pending",
+    status: "active",
+  },
+
+  booker: {
+    id: "BK001",
+    name: "Arun Kumar",
+    email: "booker@example.com",
+    role: ROLES.BOOKER,
+    status: "active",
+  },
+};
+
+export const DASHBOARD_ROUTES = {
+  admin: "/dashboard/admin",
+  caretaker: "/dashboard/caretaker",
+  booker: "/dashboard/booker",
+};
+
+export const MOCK_CARETAKERS = [
+  {
+    id: "CT002",
+    name: "Priya K.",
+    initials: "PK",
+    city: "Coimbatore",
+    experienceYears: 3,
+    dailyCharge: 800,
+    shiftHours: 8,
+    rating: 4.9,
+    reviewCount: 48,
+    completedBookings: 64,
+    verificationStatus: "verified",
+    availability: "available",
+    workingDays: ["Weekdays", "Weekends"],
+    languages: ["Tamil", "English"],
+    services: [
+      "Patient companionship",
+      "Everyday assistance",
+    ],
+    avatarColor: "mint",
+  },
+  {
+    id: "CT003",
+    name: "Karthik R.",
+    initials: "KR",
+    city: "Coimbatore",
+    experienceYears: 2,
+    dailyCharge: 950,
+    shiftHours: 8,
+    rating: 4.8,
+    reviewCount: 36,
+    completedBookings: 52,
+    verificationStatus: "verified",
+    availability: "available",
+    workingDays: ["Weekdays"],
+    languages: ["Tamil", "English"],
+    services: [
+      "Hospital companionship",
+      "Family coordination",
+    ],
+    avatarColor: "lavender",
+  },
+  {
+    id: "CT004",
+    name: "Meena S.",
+    initials: "MS",
+    city: "Chennai",
+    experienceYears: 4,
+    dailyCharge: 750,
+    shiftHours: 8,
+    rating: 4.7,
+    reviewCount: 29,
+    completedBookings: 43,
+    verificationStatus: "verified",
+    availability: "available",
+    workingDays: ["Weekdays", "Weekends"],
+    languages: ["Tamil", "Telugu"],
+    services: [
+      "Elderly companionship",
+      "Everyday assistance",
+    ],
+    avatarColor: "peach",
+  },
+  {
+    id: "CT005",
+    name: "Anjali M.",
+    initials: "AM",
+    city: "Bengaluru",
+    experienceYears: 2,
+    dailyCharge: 1000,
+    shiftHours: 8,
+    rating: 4.8,
+    reviewCount: 22,
+    completedBookings: 30,
+    verificationStatus: "verified",
+    availability: "unavailable",
+    workingDays: ["Weekends"],
+    languages: ["English", "Kannada"],
+    services: [
+      "Patient companionship",
+      "Family coordination",
+    ],
+    avatarColor: "blue",
+  },
+  {
+    id: "CT006",
+    name: "Rahul S.",
+    initials: "RS",
+    city: "Coimbatore",
+    experienceYears: 1,
+    dailyCharge: 700,
+    shiftHours: 8,
+    rating: null,
+    reviewCount: 0,
+    completedBookings: 0,
+    verificationStatus: "pending",
+    availability: "available",
+    workingDays: ["Weekdays"],
+    languages: ["Tamil", "English"],
+    services: ["Patient companionship"],
+    avatarColor: "mint",
+  },
+];
